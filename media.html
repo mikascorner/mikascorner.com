@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>favorite media</title>
+    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap');
+html, body {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: "pixelify sans", "Courier New", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: .2px;
+    color: #fdb634;
+    overflow: auto;
+}
+.bg {
+    background-image: url("images/static/media-bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+    position: fixed;
+}
+.content {
+    position: absolute;
+    width: 100%;
+}
+a {
+    color: white;
+    font-style: italic;
+    font-weight: bold;
+}
+h1, h2, h3 {
+    width: 100%;
+    text-align: center;
+    font-style: italic;
+    text-shadow: 0px 0px 8px rgba(0,0,0,1);
+}
+h2 {
+    margin-top: 100px;
+}
+.tooltip {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;  
+}
+.tooltiptext {
+    visibility: hidden;
+    width: 200px;
+    background-color: #fdb634;
+    background-image: url("images/static/bg2.png");
+    color: white;
+    text-align: center;
+    padding: 5px 5px;
+    position: absolute;
+    z-index: 1;
+    top: 115%;
+    left: 50%;
+    margin-left: -100px;
+    filter: drop-shadow(0px 0px 7px #fdb634) grayscale(0%);
+}
+.blinkie {
+    top: 90%;
+}
+.icon .tooltiptext {
+    top: 130%;
+}
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+}
+.items {
+    display: flex; 
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 80%;
+    max-width: 700px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.items img {
+    align-self: center;
+    width: fit-content;
+    margin: 2px;
+    max-width: 120px;
+    max-height: 170px;
+    height: auto;
+    margin: 0px;
+}
+.left img {
+    transform: rotate(-3deg);
+}
+.right img {
+    transform: rotate(3deg);
+}
+.items .left img:hover, .items .right img:hover, .items img:hover {
+    transform: scale(1.5) rotate(0deg);
+    filter: drop-shadow(0px 0px 7px #fdb634) grayscale(0%);
+    z-index: 1;
+}
+.items div:hover {
+    z-index: 1;
+}
+.icon img {
+    border-radius: 50%;
+    margin: -10px;
+}
+img {
+    filter: drop-shadow(0px 0px 6px black) grayscale(80%);
+}
+    </style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="content">
+    <br>
+    <div style="width: 80%; max-width: 700px; position: absolute; left: 50%; transform: translateX(-50%); margin-top: 25px;"><nav><a href="index.html" style="color: #fdb634;"><img src="images/gifs/g35.gif" style="filter: grayscale(20%); width: 50px;"></a></nav></div>
+    <br>
+    <br>
+    <h1>my favorite pieces<br>of media</h1>
+    <!-- ALBUMS -->
+    <section class="items">
+        <h2>albums</h2>
+        <div class="tooltip left"><img src="images/media/albums/breach.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/1El3k8dU3sKyoGUeuyrolH" target="_blank">breach</a><br>twenty one pilots<br><a href="top.html">(see shrine)</a><br><br>i have been a twenty one pilots fan since middle school. this album dropped the same week i was quitting my job. i don't think i can count how many times i listened through it that week.<br><br>favorite song: rawfear</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/albums/a-quiet-and-harmless-living.png"><span class="tooltiptext"><a href="https://open.spotify.com/album/5egJ5566L6RrYEsz1JOYvd" target="_blank">a quiet and harmless living</a><br>matt maeson<br><br>this album also dropped the week i quit my job. i listened to it on repeat for months while trying to figure out what to do with my life. matt wrestles throughout the album with his mental health, addiction, faith, and relationships.<br><br>favorite song: cursive</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/albums/the-great-divide.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/2fnkyn9EybagIoFJ7a13oz" target="_blank">the great divide</a><br>noah kahan<br><br>each track paints a vivid picture of an interpersonal conflict or <em>divide</em>.<br><br>favorite song: paid time off</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/albums/sunlight.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/3zZi1vy6CnNZX7lbcRJtXo" target="_blank">sunlight</a><br>spacey jane<br><br>my go-to album for summer drives with the windows down.<br><br>favorite song: booster seat</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/albums/this-city-isnt-big-enough.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/33HIE0PoNIJRwjvgGB6iXL" target="_blank">this city isn't big enough</a><br>apes of the state<br><br>apes of the state describe their music as "diy folk punk" and that's precicely what they deliver.<br><br>favorite song: plate glass apology</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/albums/the-lumineers.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/6NWYmlHxAME5KXtxrTlUxW" target="_blank">the lumineers</a><br>the lumineers<br><br>the lumineers first studio album, unpolished and heartfelt.<br><br>favorite song: flapper girl</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/albums/the-weatherman.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/3IcfYXw7lTtLfG5XWLlSZi" target="_blank">the weatherman</a><br>gregory alan isakov<br><br>warm folk.<br><br>favorite song: second chances</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/albums/the-sound-a-body-makes-when-its-still.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/0HMgzw7KIZ7gnmkfeOxCs6" target="_blank">the sound a body makes when it's still</a><br>hot mulligan<br><br>a rock album filled with anxiety around the existential nighmare of being a person in a body.<br><br>favorite song: the whole thing's a vibe</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/albums/how-to-friend-love-freefall.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/7vXiklrUeffx5o2F8VYwm3" target="_blank">how to: friend, love, freefall</a><br>rainbow kitten surprise<br><br>some of my favorite vibey background music.<br><br>favorite song: matchbox + moody orange</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/albums/if-this-isnt-nice-i-dont-know-what-is.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/0QnWm07An8WyO3eupjBDoP" target="_blank">if this isn't nice, i don't know what is</a><br>still woozy<br><br>also some of my favorite vibey background music.<br><br>favorite song: kenny</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/albums/the-year-of-hibernation.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/7jG32gfkuo10qarPgmWC7q" target="_blank">the year of hibernation</a><br>youth lagoon<br><br>captures the sound of nostalgia.<br><br>favorite song: 17</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/albums/dont-all-look-up-at-once.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/3a7wlGYi97AWoOBZxgjp77" target="_blank">don't all look up at once</a><br>ezra bell<br><br>i can only describe this as weird folk.<br><br>favorite song: junk food chimney</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/albums/damn.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/4eLPsYPBmXABThSJ821sqY" target="_blank">damn</a><br>kendrick lamar<br><br>a <em>damn</em> good album from a hip hop god.<br><br>favorite song: love</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/albums/kind-of-blue.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/1weenld61qoidwYuZ1GESA" target="_blank">kind of blue</a><br>miles davis<br><br>undoubtably one of the greatest jazz albums of all time.<br><br>favorite song: so what</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/albums/listen-to-the-river.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/76cgD3GCVKujsaZrO5bUCw" target="_blank">listen to the river</a><br>david wimbish & the collection<br><br>my favorite faith crisis album. has beautiful themes that tie the entire album together.<br><br>favorite song: the alchemy of awe</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/albums/nothing-happens.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/7eed9MBclFPjjjvotfR2e9" target="_blank">nothing happens</a><br>wallows<br><br>vibey indie rock<br><br>favorite song: sidelines</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/albums/fantasies.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/1N2HeWMUjuAxYL7UnA63JH" target="_blank">fantasies</a><br>metric<br><br>indie rock<br><br>favorite song: twilight galaxy</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/albums/heartbreak-city.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/79hNMShrF8PW4aXOyjCSqA" target="_blank">heartbreak city</a><br>blanket approval<br><br>indie rock band i found through a song of theirs, <a href="https://open.spotify.com/album/4QykBdUKhwjzgXKjVClNLj" target="_blank">my soft spots my robots</a>, that twenty one pilots interpolated into their own song, <a href="https://open.spotify.com/track/0d2Ik5rp9Icd1oqn4178x2" target="_blank">robot voices</a>.<br><br>favorite song: flees</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/albums/historian.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/0LqhbUfmHsxovfSirhEIGu" target="_blank">historian</a><br>lucy dacus<br><br>soulful indie rock<br><br>favorite song: night shift</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/albums/chase.jpg"><span class="tooltiptext"><a href="https://open.spotify.com/album/6WlJw5nden9COAJaZheEuh" target="_blank">chase</a><br>aaron may<br><br>vibey rap that makes me feel things<br><br>favorite song: let go</span>
+        </div>
+        
+        <!-- BOOKS -->
+        <h2>books</h2>
+        <div class="tooltip left"><img src="images/media/books/piranesi.jpg"><span class="tooltiptext"><a href="https://www.goodreads.com/book/show/50202953-piranesi" target="_blank">piranesi</a><br>susanna clarke<br><br>my all-time favorite book. very light and enjoyable read. i beg everyone i encounter to read it. or listen, the audiobook is read by the lovely voice of chiwetel ejiofor. see my <a href="piranesi.html">piranesi shrine</a></span>
+        </div>
+        <div class="tooltip right"><img src="images/media/books/how-high-we-go-in-the-dark.jpg"><span class="tooltiptext"><a href="https://www.goodreads.com/book/show/57850265-how-high-we-go-in-the-dark" target="_blank">how high we go in the dark</a>: a novel<br>sequoia nagamatsu<br><br>each chapter follows a unique character navigating a global catastrophe. a fascinating read about the resillience of humans.</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/books/the-city-&-the-city.jpg"><span class="tooltiptext"><a href="https://www.goodreads.com/book/show/4703581-the-city-the-city" target="_blank">the city & the city</a><br>china mieville</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/books/the-anthropocene-reviewed.jpg"><span class="tooltiptext"><a href="https://www.goodreads.com/book/show/55145261-the-anthropocene-reviewed" target="_blank">the anthropocene reviewed</a>: essays on a human-centered planet<br>john green</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/books/the-hidden-life-of-trees.jpg"><span class="tooltiptext"><a href="https://www.goodreads.com/book/show/28256439-the-hidden-life-of-trees" target="_blank">the hidden life of trees</a>: what they feel, how they communicate<br>peter wohlleben</span>
+        </div>
+        
+        <!-- TV & MOVIES -->
+        <h2>tv & movies</h2>
+        <div class="tooltip left"><img src="images/media/tv/wall-e.jpg"><span class="tooltiptext"><a href="https://www.rottentomatoes.com/m/wall_e" target="_blank">wall-e</a><br>2008</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/tv/wake-up-dead-man.jpg"><span class="tooltiptext"><a href="https://www.rottentomatoes.com/m/wake_up_dead_man_a_knives_out_mystery" target="_blank">wake up dead man</a>: a knives out mystery<br>2025</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/tv/avatar-the-last-airbender.jpg"><span class="tooltiptext"><a href="https://www.rottentomatoes.com/tv/avatar_the_last_airbender" target="_blank">avatar</a>: the last airbender<br>2005-2008<br><br>i believe avatar to be the greatest childrens' animated series of all time. it still resinates deeply with me in adulthood. i truly cannot reccommend this show enough.</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/tv/the-good-place.jpg"><span class="tooltiptext"><a href="https://www.rottentomatoes.com/tv/good_place" target="_blank">the good place</a><br>2016-2020</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/tv/parks-and-recreation.jpg"><span class="tooltiptext"><a href="https://www.rottentomatoes.com/tv/parks_and_recreation" target="_blank">parks and recreation</a><br>2009-2015</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/tv/assassination-classroom.jpg"><span class="tooltiptext"><a href="https://www.imdb.com/title/tt3837246" target="_blank">assassination classroom</a><br>2013-2016</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/tv/over-the-garden-wall.jpg"><span class="tooltiptext"><a href="https://www.rottentomatoes.com/tv/over_the_garden_wall_2014_2" target="_blank">over the garden wall</a><br>2014</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/tv/fullmetal-alchemist-brotherhood.jpg"><span class="tooltiptext"><a href="https://www.rottentomatoes.com/tv/fullmetal_alchemist_brotherhood" target="_blank">fullmetal alchemist brotherhood</a><br>2009</span>
+        </div>
+        
+        <!-- PODCASTS -->
+        <h2>podcasts</h2>
+        <div class="tooltip left"><img src="images/media/podcasts/the-rest-is-science.jpg"><span class="tooltiptext"><a href="https://therestis.com/science" target="_blank">the rest is science</a><br><br>science podcast hosted by <a href="https://en.wikipedia.org/wiki/Michael_Stevens_(YouTuber)" target="_blank">michael stevens</a> (vsauce) and <a href="https://en.wikipedia.org/wiki/Hannah_Fry" target ="_blank">hannah fry</a> (professor of mathematics). fun conversations between two very smart people about obscure scientific topics. my favorite episode so far is <a href="https://youtu.be/Lq52irnwDNQ?si=pGOxicNvJMO4bg0y" target="_blank">(finite) numbers so large they'd destroy you</a>.</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/podcasts/humans.jpg"><span class="tooltiptext"><a href="https://www.humanswithhank.com/" target="_blank">humans</a><br><br>hank green talks with guests about how weird humans are.</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/podcasts/enneagram-five.png"><span class="tooltiptext"><a href="https://enneagramfive.com/" target="_blank">enneagram five</a><br><br>a podcast by and for <a href="https://www.enneagraminstitute.com/type-5/" target="_blank">enneagram fives</a>.</span>
+        </div>
+        <div class="tooltip right"><img src="images/media/podcasts/the-rise-and-fall-of-mars-hill.png"><span class="tooltiptext"><a href="https://www.christianitytoday.com/podcasts/the-rise-and-fall-of-mars-hill/" target="_blank">the rise and fall of mars hill</a><br><br>a podcast documentary series about <a href="https://en.wikipedia.org/wiki/Mars_Hill_Church" target="_blank">mars hill church</a> and <a href="https://en.wikipedia.org/wiki/Mark_Driscoll" target="_blank">mark driscoll</a>.</span>
+        </div>
+        <div class="tooltip left"><img src="images/media/podcasts/devil-and-the-deep-blue-sea.jpg"><span class="tooltiptext"><a href="https://www.christianitytoday.com/podcasts/devil-and-the-deep-blue-sea/" target="_blank">devil and the deep blue sea</a><br><br>a podcast documentary series about the <a href="https://en.wikipedia.org/wiki/Satanic_panic" target="_blank">satanic panic</a>.</span>
+        </div>
+        
+        <!-- YOUTUBE -->
+        <h2>youtube</h2>
+        <div class="tooltip icon left"><img src="images/media/youtube/hank-green.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@hankschannel" target="_blank">hank green</a><br><br>gives me faith in humanity. hank is an excellent science communicator (created crash course with brother john green). discusses relavent scientific issues in a highly informative, digestible, and hopeful way. i also really like his show on the channel complexly, <a href="https://youtube.com/playlist?list=PLrrb6Kww-RX0Uk1ODpLsnMkzsyLqHsWbw&si=Q3Rmj0GFFqhQtSXj" target="_blank">ask hank anything</a>.</span>
+        </div>
+        <div class="tooltip icon right"><img src="images/media/youtube/gutsick-gibbon.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@GutsickGibbon" target="_blank">gutsick gibbon</a><br><br>erika is a phd student in biological anthropology who makes fun educational videos about evolution and debunking young earth creationism. i found this channel through a series where erika teaches evolutionary theory to young earth creationist will duffy. <a href="https://youtube.com/playlist?list=PLzqlYw_MzCza1mORzPO8y8sAnXdbaNMzZ" target="_blank">link to playlist</a>. i have found her content very helpful for learning the very cool science of evolution and deconstructing the young earth creationism was taught as a child.</span>
+        </div>
+        <div class="tooltip icon left"><img src="images/media/youtube/genetically-modified-skeptic.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@GeneticallyModifiedSkeptic" target="_blank">genetically modified skeptic</a><br><br>produces high quality and well researched videos critiquing christianity.</span>
+        </div>
+        <div class="tooltip icon right"><img src="images/media/youtube/paulogia.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@Paulogia" target="_blank">paulogia</a><br><br>a former christian who takes a look at the claims of christians.</span>
+        </div>
+        <div class="tooltip icon left"><img src="images/media/youtube/euro-brady.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@eurobrady" target="_blank">euro brady</a><br><br>brady provides a therapist's perspective on the stories and characters within video games. i really enjoy all of his content, particularly his playthroughs of <a href="https://youtube.com/playlist?list=PLBmriQSLAuRIKmVTuOGxQNOycHRWpnDg0&si=H-UMGIgXBT2-J-9T" target="_blank">slay the princess</a> and <a href="https://youtube.com/playlist?list=PLBmriQSLAuRLMNv-uO-5FLtgTbcQXNjIJ&si=ZJfrxF38sQzxaB0R" target="_blank">mouthwashing</a>.</span>
+        </div>
+        <div class="tooltip icon right"><img src="images/media/youtube/schnee.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@schnee1" target="_blank">schnee</a><br><br>schnee analyzes fictional media. i enjoy his perspective on series like arcane and the spiderverse films.</span>
+        </div>
+        <div class="tooltip icon left"><img src="images/media/youtube/struthless.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@struthless" target="_blank">struthless</a><br><br>the most creative video essays i've come across. honest, hopeful, and informative.</span>
+        </div>
+        <div class="tooltip icon right"><img src="images/media/youtube/mumbo-jumbo.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@ThatMumboJumbo" target="_blank">mumbo jumbo</a><br><br>my favorite minecraft youtuber. he is hilariously bad at the actual gameplay but brilliant at redstone and building.</span>
+        </div>
+        <div class="tooltip icon left"><img src="images/media/youtube/hazel-thayer.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@hazelisonline" target="_blank">hazel thayer</a><br><br>relatable and informed video essays about culture and politics.</span>
+        </div>
+        <div class="tooltip icon right"><img src="images/media/youtube/david-achu.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@david_is_achu" target="_blank">david achu</a><br><br>fun video essays about internet culture</span>
+        </div>
+        <div class="tooltip icon left"><img src="images/media/youtube/corridor-crew.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@CorridorCrew" target="_blank">corridor crew</a><br><br>vfx artists reacting to popular media and creating fun content.</span>
+        </div>
+        <div class="tooltip icon right"><img src="images/media/youtube/eddie-burback.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@EddyBurback" target="_blank">eddie burback</a><br><br>just very fun videos.</span>
+        </div>
+        <div class="tooltip icon left"><img src="images/media/youtube/11-foot-8-plus-8.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@11foot8plus8" target="_blank">11 foot 8 plus 8</a><br><br>videos of large vehicles making even larger mistakes going under a low bridge.</span>
+        </div>
+        <div class="tooltip icon right"><img src="images/media/youtube/wendigoon.jpg"><span class="tooltiptext"><a href="https://www.youtube.com/@Wendigoon" target="_blank">wendigoon</a><br><br>stories about everything from internet horror to criptids.</span>
+        </div>
+    </section>
+    <p style="margin-top: 200px; text-align: center; text-shadow: 0px 0px 8px rgba(0,0,0,1);"><img src="images/gifs/g3.gif" alt="under construction" style="filter: drop-shadow(0 0 0)"><br><strong><em>always adding more things</em></strong></p>
+    <br>
+</div>
+</body>
+</html>

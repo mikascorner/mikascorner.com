@@ -1,0 +1,497 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen&display=swap&text=0123456789');
+
+body {
+    font-family: "Silkscreen", "pixelify sans", "Courier New", sans-serif;
+    font-size: 18px;
+    letter-spacing: .1px;
+    color: #f8f3ed;
+    background-color: #111111;
+    margin: 0;
+    display: block;
+    overflow-y: auto;
+    width: 100%;
+}
+#page {
+    background: var(--bg-image);
+    background-color: #111111;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    height: 95%;
+    width: 100%;
+    position: absolute;
+    color: var(--text-color);
+    image-rendering: pixelated;
+}
+p, h1, h2, h3, h4, h5, h6, .buttons, #bottom, dl, summary {
+    margin: 10px;
+}
+h2, h3, h4, summary {
+    text-align:center;
+}
+summary {
+    font-size: 1.5em;
+    margin-top: 0.83em;
+    margin-bottom: 0.83em;
+    margin-left: 0;
+    margin-right: 0;
+    font-weight: bold;
+    text-decoration: underline;
+}
+summary::-webkit-details-marker {
+    font-size: 1.5em;
+}
+article {
+    height: 85%;
+    width: 85%;
+    max-width: 600px;
+    max-height: 600px;
+    position: absolute;
+    padding-top: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    top: 50%;
+    left: 50%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    
+}
+header:first-child {
+    height: 30px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+a {color: var(--text-color); }
+nav {
+    position: absolute;
+    top: 5px;
+    left: 2%;
+    width: auto;
+    height: 30px;
+}
+nav a {
+    color: var(--accent);
+    background-color: transparent;
+    margin: 0px;
+    padding: 1px;
+    border: 3px transparent solid;
+    text-decoration: underline;
+}
+nav a:hover{
+    border: 3px var(--accent) outset;
+}
+nav a:active {
+    border: 3px var(--accent) inset;
+}
+header h1:first-child {
+    color: var(--accent);
+    font-size: 30px;
+    margin: auto;
+    text-align: right;
+    margin-right: 20px;
+    width: auto;
+}
+main {
+    background-color: var(--theme-color);
+    border: 2px var(--accent) dotted;
+    height: 100%;
+    width: 100%;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    overflow: auto;
+}
+img {
+    margin: auto;
+    border: 2px var(--accent) dotted;
+    display: block;
+}
+#album {
+    content: var(--album);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+#album-name::after {
+    content: var(--album-name);
+}
+#album-date::after {
+    content: var(--album-date);
+}
+#album-song::after {
+    content: var(--album-song);
+}
+#album-fact::after {
+    content: var(--album-fact);
+}
+#album-gif::after {
+    content: var(--album-gif);
+}
+#slogan::after {
+    content: var(--slogan);
+}
+#manifesto::after {
+    content: var(--manifesto);
+}
+.logo::after {
+    content: var(--logo);
+}
+#joshler {
+    content: var(--joshler);
+}
+iframe {
+    display: block;
+    width: 90%;
+    height: 480px;
+    margin: auto;
+    border: 2px var(--accent) dotted;
+}
+.middle {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.column {
+    width: 50%;
+    height: auto;
+}
+.row {
+    width: 100%;
+    height: auto;
+}
+@media (max-width: 600px) {
+    .column {
+        flex: 95%;
+    }
+}
+#bottom {
+    width: 95%;
+    margin: auto;
+}
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.right{
+    float: right;
+    top: 5px;
+    right: 5px;
+}
+#updates {
+    display: block;
+    height: 250px;
+    width: 90%;
+    overflow-y: scroll;
+    padding: 0;
+    margin: 10px;
+    border: 2px var(--accent) dotted;
+}
+#updates dt, #updates dd {
+    background-color: var(--theme-color);
+    margin: 0;
+    padding: 10px;
+}
+dt {
+    font-weight: bold;
+}
+/* ===== THEMES ===== */
+:root {
+/* breach */
+    --eighth-text: #111111;
+    --eighth-bg-image: url('images/top/drumshow.gif');
+    --eighth-theme: rgba(227 76 62 / .5);
+    --eighth-accent: #e34c3e;
+    --eighth-joshler: url('images/top/breach-joshler.png');
+    --eighth-logo: url('images/top/breach-logo.png');
+    --eighth-album: url('images/top/breach.jpg');
+    --eighth-album-name: "breach";
+    --eighth-album-date: "sept 12, 2025";
+    --eighth-album-song: "rawfear / downstairs / garbage";
+    --eighth-album-fact: "insert breach fact";
+    --eighth-album-gif: "drumshow music video";
+    --eighth-slogan: "did you learn a thing?";
+    --eighth-manifesto: "you find yourself right back where you started. you tried your best, you breached the city walls, but you fell back into the cycle and breached their trust. somehow, despite it all, they still believe in you. will you try again?";
+/* clancy */
+    --seventh-text: #fde61e;
+    --seventh-bg-image: url('images/top/overcompensate.gif');
+    --seventh-theme: rgba(222 59 52 / .5);
+    --seventh-accent: #fde61e;
+    --seventh-joshler: url('images/top/clancy-joshler.png');
+    --seventh-logo: url('images/top/clancy-logo.png');
+    --seventh-album: url('images/top/clancy.jpg');
+    --seventh-album-name: "clancy";
+    --seventh-album-date: "may 24, 2024";
+    --seventh-album-song: "navigating / oldies station / snap back";
+    --seventh-album-fact: "insert clancy fact";
+    --seventh-album-gif: "overcompensate music video";
+    --seventh-slogan: "welcome back to trench";
+    --seventh-manifesto: "you find yourself returning to liberate the city you only narrowly escaped from. you feel unstable, teetering on the edge of a backslide, but you are determined not to lose this battle. will you lose yourself?";
+/* scaled and icy */
+    --sixth-text: #f8f3ed;
+    --sixth-bg-image: url('images/top/saturday2.gif');
+    --sixth-theme: rgba(129 193 203 / .5);
+    --sixth-accent: #ee88af;
+    --sixth-joshler: url('images/top/sai-joshler.png');
+    --sixth-logo: url('images/top/sai-logo.png');
+    --sixth-album: url('images/top/sai.jpg');
+    --sixth-album-name: "scaled and icy";
+    --sixth-album-date: "may 21, 2021";
+    --sixth-album-song: "choker / never take it / formidable";
+    --sixth-album-fact: "insert scaled and icy fact";
+    --sixth-album-gif: "saturday music video";
+    --sixth-slogan: "clancy is dead";
+    --sixth-manifesto: "you find yourself swept up in a movement you despise. obedience is your only freedom. conformity is your only creativity. you are a mere vessel for their lies; a weapon. will you escape and carve your own path?";
+/* trench */
+    --fifth-text: #fce300;
+    --fifth-bg-image: url('images/top/jumpsuit.gif');
+    --fifth-theme: rgba(89 91 60 / .5);
+    --fifth-accent: #fce300;
+    --fifth-joshler: url('images/top/trench-joshler.png');
+    --fifth-logo: url('images/top/trench-logo.png');
+    --fifth-album: url('images/top/trench.jpg');
+    --fifth-album-name: "trench";
+    --fifth-album-date: "oct 5, 2018";
+    --fifth-album-song: "the hype / smithereens / chlorine";
+    --fifth-album-fact: "insert trench fact";
+    --fifth-album-gif: "jumpsuit music video";
+    --fifth-slogan: "east is up";
+    --fifth-manifesto: "you find yourself within the walls of a concrete city. the air is thick with oppression. living here is death itself. but beyond the walls a torch burns bright with defiance. a hundred torches burn alongside it; proof of life in the shadows. will you burn with them?";
+/* blurryface  */
+    --fourth-text: #eaeaea;
+    --fourth-bg-image: url('images/top/stressed-out.gif');
+    --fourth-theme: rgba(0 0 0 / .5);
+    --fourth-accent: #df2a2a;
+    --fourth-joshler: url('images/top/blurryface-joshler.png');
+    --fourth-logo: url('images/top/blurryface-logo.png');
+    --fourth-album: url('images/top/blurryface.jpg');
+    --fourth-album-name: "blurryface";
+    --fourth-album-date: "may 15, 2015";
+    --fourth-album-song: "tear in my heart / goner / not today";
+    --fourth-album-fact: "insert blurryface fact";
+    --fourth-album-gif: "stressed out music video";
+    --fourth-slogan: "";
+    --fourth-manifesto: "";
+/* vessel */
+    --third-text: black;
+    --third-bg-image: url('images/top/guns-for-hands.gif');
+    --third-theme: rgba(231 231 231 / .5);
+    --third-accent: #89a9ce;
+    --third-joshler: url('images/top/vessel-joshler.png');
+    --third-logo: url('images/top/vessel-logo.png');
+    --third-album: url('images/top/vessel.jpg');
+    --third-album-name: "vessel";
+    --third-album-date: "jan 8, 2013";
+    --third-album-song: "semi-automatic / migraine / screen";
+    --third-album-fact: "insert vessel fact";
+    --third-album-gif: "guns for hands music video";
+    --third-slogan: "";
+    --third-manifesto: "";
+/* regional at best */
+    --second-text: #ffffff;
+    --second-bg-image: url('images/top/guns-for-hands2.gif');
+    --second-theme: rgba(107 193 218 / .5);
+    --second-accent: #e22c00;
+    --second-joshler: url('images/top/rab-joshler.png');
+    --second-logo: url('images/top/rab-logo.png');
+    --second-album: url('images/top/rab.jpg');
+    --second-album-name: "regional at best";
+    --second-album-date: "july 8, 2011";
+    --second-album-song: "lovely / forest / kitchen sink";
+    --second-album-fact: "insert rab fact";
+    --second-album-gif: "episode 05 - regional at best: the web series";
+    --second-slogan: "";
+    --second-manifesto: "";
+/* self titled */
+    --first-text: #0f0f0f;
+    --first-bg-image: url('images/top/trapdoor.gif');
+    --first-theme: rgba(236 236 236 / .5);
+    --first-accent: #9e3e9f;
+    --first-joshler: url('images/top/self-titled-(not)-joshler.png');
+    --first-logo: url('images/top/self-titled-logo.png');
+    --first-album: url('images/top/self-titled.jpg');
+    --first-album-name: "twenty one pilots";
+    --first-album-date: "dec 29, 2009";
+    --first-album-song: "addict with a pen / trapdoor / a car, a torch, a death";
+    --first-album-fact: "insert self titled fact";
+    --first-album-gif: "trapdoor live @ the battle of the bands 10-11-09";
+    --first-slogan: "";
+    --first-manifesto: "";
+/* default */
+    --text-color: var(--eighth-text);
+    --bg-image: var(--eighth-bg-image);
+    --theme-color: var(--eighth-theme);
+    --accent: var(--eighth-accent);
+    --joshler: var(--eighth-joshler);
+    --logo: var(--eighth-logo);
+    --album: var(--eighth-album);
+    --album-name: var(--eighth-album-name);
+    --album-date: var(--eighth-album-date);
+    --album-song: var(--eighth-album-song);
+    --album-fact: var(--eighth-album-fact);
+    --album-gif: var(--eighth-album-gif);
+    --slogan: var(--eighth-slogan);
+    --manifesto: var(--eighth-manifesto);
+}
+/* THEME SWITCHES */
+/* breach */
+#theme-switch8:checked ~ #page {
+    --text-color: var(--eighth-text);
+    --bg-image: var(--eighth-bg-image);
+    --theme-color: var(--eighth-theme);
+    --accent: var(--eighth-accent);
+    --joshler: var(--eighth-joshler);
+    --logo: var(--eighth-logo);
+    --album: var(--eighth-album);
+    --album-name: var(--eighth-album-name);
+    --album-date: var(--eighth-album-date);
+    --album-song: var(--eighth-album-song);
+    --album-fact: var(--eighth-album-fact);
+    --album-gif: var(--eighth-album-gif);
+    --slogan: var(--eighth-slogan);
+    --manifesto: var(--eighth-manifesto);
+}
+/* clancy */
+#theme-switch7:checked ~ #page {
+    --text-color: var(--seventh-text);
+    --bg-image: var(--seventh-bg-image);
+    --theme-color: var(--seventh-theme);
+    --accent: var(--seventh-accent);
+    --joshler: var(--seventh-joshler);
+    --logo: var(--seventh-logo);
+    --album: var(--seventh-album);
+    --album-name: var(--seventh-album-name);
+    --album-date: var(--seventh-album-date);
+    --album-song: var(--seventh-album-song);
+    --album-fact: var(--seventh-album-fact);
+    --album-gif: var(--seventh-album-gif);
+    --slogan: var(--seventh-slogan);
+    --manifesto: var(--seventh-manifesto);
+}
+/* scaled and icy */
+#theme-switch6:checked ~ #page {
+    --text-color: var(--sixth-text);
+    --bg-image: var(--sixth-bg-image);
+    --theme-color: var(--sixth-theme);
+    --accent: var(--sixth-accent);
+    --joshler: var(--sixth-joshler);
+    --logo: var(--sixth-logo);
+    --album: var(--sixth-album);
+    --album-name: var(--sixth-album-name);
+    --album-date: var(--sixth-album-date);
+    --album-song: var(--sixth-album-song);
+    --album-fact: var(--sixth-album-fact);
+    --album-gif: var(--sixth-album-gif);
+    --slogan: var(--sixth-slogan);
+    --manifesto: var(--sixth-manifesto);
+}
+/* trench */
+#theme-switch5:checked ~ #page {
+    --text-color: var(--fifth-text);
+    --bg-image: var(--fifth-bg-image);
+    --theme-color: var(--fifth-theme);
+    --accent: var(--fifth-accent);
+    --joshler: var(--fifth-joshler);
+    --logo: var(--fifth-logo);
+    --album: var(--fifth-album);
+    --album-name: var(--fifth-album-name);
+    --album-date: var(--fifth-album-date);
+    --album-song: var(--fifth-album-song);
+    --album-fact: var(--fifth-album-fact);
+    --album-gif: var(--fifth-album-gif);
+    --slogan: var(--fifth-slogan);
+    --manifesto: var(--fifth-manifesto);
+}
+/* blurryface */
+#theme-switch4:checked ~ #page {
+    --text-color: var(--fourth-text);
+    --bg-image: var(--fourth-bg-image);
+    --theme-color: var(--fourth-theme);
+    --accent: var(--fourth-accent);
+    --joshler: var(--fourth-joshler);
+    --logo: var(--fourth-logo);
+    --album: var(--fourth-album);
+    --album-name: var(--fourth-album-name);
+    --album-date: var(--fourth-album-date);
+    --album-song: var(--fourth-album-song);
+    --album-fact: var(--fourth-album-fact);
+    --album-gif: var(--fourth-album-gif);
+    --slogan: var(--fourth-slogan);
+    --manifesto: var(--fourth-manifesto);
+}
+/* vessel */
+#theme-switch3:checked ~ #page {
+    --text-color: var(--third-text);
+    --bg-image: var(--third-bg-image);
+    --theme-color: var(--third-theme);
+    --accent: var(--third-accent);
+    --joshler: var(--third-joshler);
+    --logo: var(--third-logo);
+    --album: var(--third-album);
+    --album-name: var(--third-album-name);
+    --album-date: var(--third-album-date);
+    --album-song: var(--third-album-song);
+    --album-fact: var(--third-album-fact);
+    --album-gif: var(--third-album-gif);
+    --slogan: var(--third-slogan);
+    --manifesto: var(--third-manifesto);
+}
+/* regional at best */
+#theme-switch2:checked ~ #page {
+    --text-color: var(--second-text);
+    --bg-image: var(--second-bg-image);
+    --theme-color: var(--second-theme);
+    --accent: var(--second-accent);
+    --joshler: var(--second-joshler);
+    --logo: var(--second-logo);
+    --album: var(--second-album);
+    --album-name: var(--second-album-name);
+    --album-date: var(--second-album-date);
+    --album-song: var(--second-album-song);
+    --album-fact: var(--second-album-fact);
+    --album-gif: var(--second-album-gif);
+    --slogan: var(--second-slogan);
+    --manifesto: var(--second-manifesto);
+}
+/* self titled */
+#theme-switch1:checked ~ #page {
+    --text-color: var(--first-text);
+    --bg-image: var(--first-bg-image);
+    --theme-color: var(--first-theme);
+    --accent: var(--first-accent);
+    --joshler: var(--first-joshler);
+    --logo: var(--first-logo);
+    --album: var(--first-album);
+    --album-name: var(--first-album-name);
+    --album-date: var(--first-album-date);
+    --album-song: var(--first-album-song);
+    --album-fact: var(--first-album-fact);
+    --album-gif: var(--first-album-gif);
+    --slogan: var(--first-slogan);
+    --manifesto: var(--first-manifesto);
+}
+/* THEME SWITCH STYLE */
+.theme-switch { /* hides radio buttons */
+    position: absolute !important;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+}
+.switch-label {
+    background: transparent;
+    border: 1px dotted white;
+    color: var(--bg-color);
+    display: inline-block;
+    margin: 1% 0px 1% 10px;
+    padding: .5% 5px;
+}
+.theme-switch:focus + .switch-label,
+.switch-label:hover {
+    border: 1px dotted red;
+}

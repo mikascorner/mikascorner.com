@@ -1,0 +1,598 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen&display=swap&text=0123456789');
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+#page, button {
+    font-family: "Silkscreen", "pixelify sans", "Courier New", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: .1px;
+}
+#page {
+    color: var(--theme1);
+    background-image: var(--bg1);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+}
+p, h1, h2, h3, h4, h5, h6, .buttons, #bottom, dl {
+    margin: 10px;
+}
+h1, h2, h3, h4 {
+    font-style: italic;
+    text-align: center;
+}
+h3 {
+    margin-top: 30px;
+}
+article {
+    background-image: var(--bg2);
+    height: 85%;
+    width: 85%;
+    max-width: 600px;
+    max-height: 600px;
+    position: absolute;
+    padding-top: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    top: 50%;
+    left: 50%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    border: 3px var(--theme1) outset;
+}
+header:first-child {
+    height: 30px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+a {color: var(--theme1); }
+nav {
+    position: absolute;
+    top: 5px;
+    left: 2%;
+    width: auto;
+    height: 30px;
+}
+nav a, .dropbtn {
+    color: var(--theme2);
+    background-color: transparent;
+    margin: 0px;
+    padding: 1px;
+    border: 3px transparent solid;
+    text-decoration: underline;
+}
+nav a:hover, nav button:hover{border: 2px var(--theme1) outset;}
+nav a:active {border: 2px var(--theme1) inset;}
+header h1:first-child {
+    color: var(--theme2);
+    font-size: 30px;
+    margin: auto;
+    text-align: right;
+    margin-right: 20px;
+    width: auto;
+}
+main {
+    background-image: var(--bg3);
+    height: 100%;
+    width: 100%;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    overflow: auto;
+    border: 3px var(--theme1) inset;
+}
+blockquote::before {
+    content: open-quote;
+}
+blockquote::after {
+    content: close-quote;
+}
+video {
+    border: 2px var(--theme1) dotted;
+}
+img {
+    image-rendering: pixelated;
+}
+.cbox {
+    display: block;
+    height: 235px;
+    width: auto;
+    overflow-y: scroll;
+    margin: 10px;
+    border: 2px var(--theme1) dotted;
+    background-image: var(--bg2);
+}
+.border1 {
+    border: 2px var(--theme1) dotted;
+}
+figure {
+    background-color: var(--theme3);
+    margin: 20px;
+    padding: 20px;
+}
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.column {
+    width: 50%;
+    height: auto;
+}
+.inner-column {
+    width: 50%; 
+    height: auto;
+}
+footer {
+    background-image: var(--footer);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    height: auto;
+    width: 100%;
+    position: relative;
+    color: var(--theme2);
+}
+footer a {
+    color: var(--theme2);
+}
+footer p {
+    background-color: var(--theme1);
+    margin: 10px;
+    padding: 5px;
+}
+footer {
+    display: flex; 
+    justify-content: space-evenly;
+}
+footer div {
+    margin: 20px; 
+    align-self: center;
+    width: fit-content;
+}
+.header {
+    background-image: var(--footer);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    height: auto;
+    width: 100%;
+    position: relative;
+    color: var(--theme2);
+}
+.buttons {
+    display: flex; 
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.buttons img {
+    align-self: center;
+    width: fit-content;
+    margin: 2px;
+    width: 88px;
+    height: 31px;
+}
+.buttons img:hover {
+    transform: scale(1.5);
+    z-index: 1;
+}
+.buttons div:hover {
+    z-index: 1;
+}
+.letters {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 10px;
+}
+.letters img {
+    height: 60px;
+    align-self: center;
+    width: fit-content;
+    filter: drop-shadow(0px 0px 5px black);
+    margin-right: 2px;
+}
+.home-stamps {
+    width: fit-content; 
+    margin-left: auto; 
+    margin-right: auto; 
+}
+.home-stamps img{
+    display: inline-block;
+}
+.future-plans {
+    position: relative;
+    margin-top: 30px;
+    margin-left: auto; 
+    margin-right: auto; 
+    margin-bottom: 20px; 
+    width: fit-content;
+}
+.future-plans div {
+    position: absolute; 
+    top: 55px; 
+    left: 40px;
+    color: var(--theme4); 
+    width: 210px; 
+    height: 190px; 
+    overflow: auto; 
+    transform: skew(-3deg);
+}
+.future-plans h3 {
+    margin-top: 10px;
+}
+.future-plans a {
+    color: var(--theme4); 
+}
+.my-button div {
+    position: absolute; 
+    top: 55px; 
+    left: 40px;
+    color: var(--theme4); 
+    width: 210px; 
+    height: 190px; 
+}
+.about {
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: space-around;
+}
+.bitsnbobs {
+    width: fit-content; 
+    margin-left: auto; 
+    margin-right: auto; 
+    margin-bottom: 20px;
+}
+@media (max-width: 750px) {
+    article {
+        width: 100%;
+        max-width: 100%;
+        height: 100%;
+        max-height: 100%;
+        margin: 0;
+        top: 0;
+        left: 0;
+        -ms-transform: translate(0, 0);
+        transform: translate(0, 0);
+        border-top: 3px var(--theme1) outset;
+        border-left: none;
+        border-right: none;
+        border-bottom: none;
+        padding: 0;
+    }
+    main {
+        margin-top: 40px;
+        border-top: 3px var(--theme1) inset;
+        border-left: none;
+        border-right: none;
+        border-bottom: none;
+    }
+}
+@media (max-width: 600px) {
+    .column {
+        flex: 95%;
+    }
+    footer {
+        display: block;
+        padding-top: 20px;
+    }
+    footer div {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .letters img {
+    height: 45px;
+    }
+}
+textarea {
+    border: 2px var(--theme1) dotted;
+    background-color: var(--theme2);
+    color: var(--theme1);
+    rows: 2; 
+    cols: 19; 
+    align-self: center; 
+    width: fit-content; 
+    margin: 0 3px;
+}
+#updates {
+    display: block;
+    height: 250px;
+    width: auto;
+    overflow-y: scroll;
+    padding: 0;
+    margin: 10px;
+    border: 2px var(--theme1) dotted;
+}
+#updates dt, #updates dd {
+    background-color: var(--theme3);
+    margin: 0;
+    padding: 10px;
+}
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.right{
+    float: right;
+    display: block;
+}
+.left{
+    float: left;
+    display: block;
+}
+.center_text{
+    text-align:center;
+}
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: var(--theme2);
+    min-width: 160px;
+    z-index: 1;
+}
+.dropdown-content a {
+    color: var(--theme1);
+    background-color: var(--theme2);
+    padding: 5px 5px;
+    text-decoration: none;
+    display: block;
+}
+.dropdown-content a:hover {background-color: var(--theme1); color: var(--theme2);}
+.dropdown:hover .dropdown-content {display: block;}
+
+/* theme switcher by alexander sandberg 
+https://alexandersandberg.com/articles/creating-a-website-theme-switcher-with-css-only/
+modified by me*/
+:root {
+    /* Light mode */
+    --light-switch-icon: url('images/favicons/themeswitch.ico');
+    --light-text: "dark mode";
+    --light-bg1: url('images/static/bg1.png');
+    --light-bg2: url('images/static/bg2.png');
+    --light-bg3: url('images/static/bg3.png');
+    --light-me: url('images/static/me2.png');
+    --light-footer: url('images/static/light-footer.jpg');
+    --light-theme1: #fdb634;
+    --light-theme2: #FFF6E6;
+    --light-theme3: rgba(253 182 52 / .2);
+    --light-theme4: #B31E00;
+    --light-image1: url('images/favicons/g11.gif');
+    --light-image2: url('images/gifs/g4.gif');
+    --light-image3: url('images/gifs/g2.gif');
+    --light-image4: url('images/stamps/g1.gif');
+    --light-image5: url('images/stamps/p7.png');
+    --light-image6: url('images/stamps/g18.gif');
+    --light-image7: url('images/static/p1.png');
+    --light-image8: url('images/static/p2.png');
+    --light-image9: url('images/gifs/g7.gif');
+    --light-image10: url('images/static/sticky-note.png');
+    --light-m: url('images/gifs/letters/m.gif');
+    --light-i: url('images/gifs/letters/i.gif');
+    --light-k: url('images/gifs/letters/k.gif');
+    --light-a: url('images/gifs/letters/a.gif');
+    --light-s: url('images/gifs/letters/s.gif');
+    --light-c: url('images/gifs/letters/c.gif');
+    --light-o: url('images/gifs/letters/o.gif');
+    --light-r: url('images/gifs/letters/r.gif');
+    --light-n: url('images/gifs/letters/n.gif');
+    --light-e: url('images/gifs/letters/e.gif');
+    --light-r2: url('images/gifs/letters/r2.gif');
+
+    /* Dark mode */
+    --dark-switch-icon: url('images/favicons/themeswitch.ico');
+    --dark-text: "light mode";
+    --dark-bg1: url('images/static/dark-bg.png');
+    --dark-bg2: url('images/static/dark-bg2.png');
+    --dark-bg3: url('images/static/dark-bg3.png');
+    --dark-me: url('images/static/dark-me.png');
+    --dark-footer: url('images/static/dark-footer.jpg');
+    --dark-theme1: white;
+    --dark-theme2: black;
+    --dark-theme3: rgba(255 255 255 / .2);
+    --dark-theme4: #550080;
+    --dark-image1: url('images/favicons/g15.gif');
+    --dark-image2: url('images/gifs/g21.2.gif');
+    --dark-image3: url('images/gifs/g24.gif');
+    --dark-image4: url('images/stamps/j1.jpg');
+    --dark-image5: url('images/stamps/g24.gif');
+    --dark-image6: url('images/stamps/p17.png');
+    --dark-image7: url('images/static/p7.png');
+    --dark-image8: url('images/static/p8.png');
+    --dark-image9: url('images/gifs/g27.gif');
+    --dark-image10: url('images/static/dark-sticky-note2.png');
+    --dark-m: url('images/gifs/letters/m2.gif');
+    --dark-i: url('images/gifs/letters/i2.gif');
+    --dark-k: url('images/gifs/letters/k2.gif');
+    --dark-a: url('images/gifs/letters/a2.gif');
+    --dark-s: url('images/gifs/letters/s2.gif');
+    --dark-c: url('images/gifs/letters/c2.gif');
+    --dark-o: url('images/gifs/letters/o2.gif');
+    --dark-r: url('images/gifs/letters/r3.gif');
+    --dark-n: url('images/gifs/letters/n2.gif');
+    --dark-e: url('images/gifs/letters/e2.gif');
+    --dark-r2: url('images/gifs/letters/r4.gif');
+
+    /* Default mode */
+    --switch-icon: var(--light-switch-icon);
+    --switch-text: var(--light-switch-text);
+    --text-color: var(--light-text);
+    --bg1: var(--light-bg1);
+    --bg2: var(--light-bg2);
+    --bg3: var(--light-bg3);
+    --me: var(--light-me);
+    --footer: var(--light-footer);
+    --theme1: var(--light-theme1);
+    --theme2: var(--light-theme2);
+    --theme3: var(--light-theme3);
+    --theme4: var(--light-theme4);
+    --image1: var(--light-image1);
+    --image2: var(--light-image2);
+    --image3: var(--light-image3);
+    --image4: var(--light-image4);
+    --image5: var(--light-image5);
+    --image6: var(--light-image6);
+    --image7: var(--light-image7);
+    --image8: var(--light-image8);
+    --image9: var(--light-image9);
+    --image10: var(--light-image10);
+    --m: var(--light-m);
+    --i: var(--light-i);
+    --k: var(--light-k);
+    --a: var(--light-a);
+    --s: var(--light-s);
+    --c: var(--light-c);
+    --o: var(--light-o);
+    --r: var(--light-r);
+    --n: var(--light-n);
+    --e: var(--light-e);
+    --r2: var(--light-r2);
+}
+
+/* Switched mode */
+.theme-switch:checked ~ #page {
+    --switch-icon: var(--dark-switch-icon);
+    --switch-text: var(--dark-switch-text);
+    --text-color: var(--dark-text);
+    --bg1: var(--dark-bg1);
+    --bg2: var(--dark-bg2);
+    --bg3: var(--dark-bg3);
+    --me: var(--dark-me);
+    --footer: var(--dark-footer);
+    --theme1: var(--dark-theme1);
+    --theme2: var(--dark-theme2);
+    --theme3: var(--dark-theme3);
+    --theme4: var(--dark-theme4);
+    --image1: var(--dark-image1);
+    --image2: var(--dark-image2);
+    --image3: var(--dark-image3);
+    --image4: var(--dark-image4);
+    --image5: var(--dark-image5);
+    --image6: var(--dark-image6);
+    --image7: var(--dark-image7);
+    --image8: var(--dark-image8);
+    --image9: var(--dark-image9);
+    --image10: var(--dark-image10);
+    --m: var(--dark-m);
+    --i: var(--dark-i);
+    --k: var(--dark-k);
+    --a: var(--dark-a);
+    --s: var(--dark-s);
+    --c: var(--dark-c);
+    --o: var(--dark-o);
+    --r: var(--dark-r);
+    --n: var(--dark-n);
+    --e: var(--dark-e);
+    --r2: var(--dark-r2);
+}
+
+/* Theme switcher */
+.theme-switch { /* Hides the checkbox */
+    position: absolute !important;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+}
+
+.switch-label {
+    cursor: pointer;
+    position: sticky;
+    z-index: 1;
+    float: right;
+    top: 5px;
+    right: 5px;
+}
+.switch-label::after {
+    content: var(--image2);
+    image-rendering: pixelated;
+}
+.switch-label::before {
+    content: "";
+    align-self: center;
+    padding-right: 10px;
+}
+#image1 { 
+    content: var(--image1);
+}
+#image2 { 
+    content: var(--image2);
+}
+#image3 { 
+    content: var(--image3);
+    max-width: 100%;
+    max-height: 100px;
+}
+#image4 { 
+    content: var(--image4);
+}
+#image5 { 
+    content: var(--image5);
+}
+#image6 { 
+    content: var(--image6);
+}
+#image7 { 
+    content: var(--image7);
+}
+#image8 { 
+    content: var(--image8);
+}
+#image9 { 
+    content: var(--image9);
+}
+#image10 { 
+    content: var(--image10);
+}
+#me {
+    content: var(--me);
+}
+#m {
+    content: var(--m);
+}
+#i {
+    content: var(--i);
+}
+#k {
+    content: var(--k);
+}
+#a {
+    content: var(--a);
+}
+#s {
+    content: var(--s);
+}
+#c {
+    content: var(--c);
+}
+#o {
+    content: var(--o);
+}
+#r {
+    content: var(--r);
+}
+#n {
+    content: var(--n);
+}
+#e {
+    content: var(--e);
+}
+#r2 {
+    content: var(--r2);
+}
