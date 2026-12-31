@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap');
+@font-face {
+font-family: "pixelify sans";
+src: url('https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap');
+}
+body {
+    font-family: "pixelify sans", "Courier New"; 
+    letter-spacing: .1px; 
+    color: #fdb634;
+    font-size: 18px; 
+    line-height: 36px; 
+    background-image: url('images/background.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+article {
+    height: 90%; 
+    width: 75%;
+    max-width: 600px;
+    overflow: auto;
+    padding: 20px; 
+    background-image: url('images/dithered_background.png');
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+h1 {text-align: center;}
+a {color: #fdb634;}
+img {
+    border: 2px #fdb634 dotted;
+    width: auto;
+    max-width: 100%;
+    }
